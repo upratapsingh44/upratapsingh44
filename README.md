@@ -1,32 +1,21 @@
 ![Uday Pratap Singh — Web Development, C++ and Algorithms](linkedin-cover.png)
 
-# Hi, I’m Uday Pratap Singh
+# Hi, I'm Uday Pratap Singh
 
-**Computer Science & Engineering student · Web development · C++ and algorithms**
-
-I’m pursuing a B.Tech at Lovely Professional University after completing a Diploma in Computer Science at GLA University. I enjoy turning programming concepts into interactive, useful applications.
-
-## What I work with
-
-- **Web:** HTML, CSS, JavaScript, responsive interfaces
-- **Programming:** C, C++, Java, Python
-- **Tools:** Git, GitHub, VS Code
-- **Learning focus:** Data structures, algorithms, object-oriented programming, and complexity analysis
+I'm a Computer Science and Engineering student at Lovely Professional University. I build responsive web interfaces with Next.js, React, TypeScript and Tailwind CSS, and practice data structures and algorithms in C++.
 
 ## Selected projects
 
-| Project | What I built |
-| --- | --- |
-| **VocaBuddy** | A vocabulary learning web application developed with a team, with interactive discovery and practice features. |
-| **Algorithm Visualizer** | Step-by-step sorting and searching visualizations for understanding algorithm execution. |
-| **Personal Expense Tracker** | Income and expense management with transaction categories, balance calculations, and LocalStorage. |
+- **ElectionVerify** — Built the frontend as part of a three-person team, including multilingual claim submission, live evidence progress, searchable verdicts and the reviewer board. [Live demo](https://election-verify-umber.vercel.app/) · [Team repository](https://github.com/abdullahrizwan7/election-verify)
+- **VocaBuddy** — Built responsive UI components and word discovery features for an English vocabulary practice app. [Live demo](https://vocabbuddyy.vercel.app/dashboard)
+- **AluminiumPro** — Built catalog interactions, product finish selectors and a bulk quote inquiry flow. [Live demo](https://aluminium-pro.vercel.app/)
+
+## Tools and languages
+
+Next.js · React · TypeScript · JavaScript · Tailwind CSS · HTML · CSS · C++ · Git · GitHub · Vercel
 
 ## Code and coursework
 
-Explore [LiftX](https://github.com/upratapsingh44/LiftX), my collection of programming practice and coursework in C, C++, Java, data structures, and web development.
-
-## Connect
-
-I’m interested in connecting with developers and teams building useful applications, and in opportunities to contribute while developing my software engineering skills.
+[Programming practice and coursework](https://github.com/upratapsingh44/LiftX)
 
 [LinkedIn](https://www.linkedin.com/in/upratapsingh44/)
